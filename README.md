@@ -1,3 +1,14 @@
+> [!NOTE]
+> **RawSLAM version.** This is the version of [rmurai0610/diff-gaussian-rasterization-w-pose](https://github.com/rmurai0610/diff-gaussian-rasterization-w-pose) modified for
+> [RawSLAM: Online HDR Gaussian SLAM from Linear Radiance](https://arxiv.org/abs/2609.20589) (3DV 2027),
+> so that it can render 16-bit linear HDR images. It is used by [RawSLAM-MonoGS](https://github.com/marinaog/RawSLAM-MonoGS) (our method) and [RawSLAM-DROID-W](https://github.com/marinaog/RawSLAM-DROID-W).
+>
+> [Main repository](https://github.com/marinaog/RawSLAM) · [Paper](https://arxiv.org/abs/2609.20589) · [Project page](https://marinaog.github.io/RawSLAM/)
+>
+> The original README is below, unchanged.
+
+---
+
 # Differential Gaussian Rasterization with Camera Pose Jacobians
 
 This software is used as the rasterization engine in the paper ["Gaussian Splatting SLAM"](https://arxiv.org/abs/2312.06741), and supports:
